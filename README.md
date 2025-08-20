@@ -1,0 +1,1 @@
+# scic-simple-next-app
